@@ -77,4 +77,6 @@ jobs:
         file: app/build/outputs/apk/release/app-release-unsigned.apk
 ```
 
+[fork](https://github.com/moshkou2000/Firebase-Distribution-Github-Action)
+
 [ref](https://github.com/wzieba/Firebase-Distribution-Github-Action/tree/master)
